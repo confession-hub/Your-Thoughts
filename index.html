@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsaid thoughts</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 350px; text-align: center; }
+        h2 { color: #333; margin-bottom: 1.5rem; }
+        input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #007bff; border: none; color: white; border-radius: 6px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #0056b3; }
+        #message { display: none; color: #ff4757; font-size: 24px; font-weight: bold; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="card" id="formContainer">
+    <h2>Freedom Wall</h2>
+    
+    
+    <form action="https://formsubmit.co/danreljadecia@gmail.com" method="POST" onsubmit="handleSubmit()">
+        
+        
+        <input type="hidden" name="_captcha" value="false">
+        
+        
+        <input type="hidden" name="_next" value="https://google.com">
+
+        <input type="text" name="Name or NickName" placeholder="Your Name or NickName" required>
+        <input type="text" name="Their thoughts" placeholder="Drop your thoughts here...." required>
+        
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<div id="message">
+    Thank You, laban lang tayo, twin!
+</div>
+
+<script>
+    function handleSubmit() {
+        
+        document.getElementById('formContainer').style.display = 'none';
+        document.getElementById('message').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
